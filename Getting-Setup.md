@@ -33,3 +33,10 @@ Your now ready to start work.
 ## Step 2.
   choose Existing Project into Workspace
   ![import to workspace image](https://raw.githubusercontent.com/dfoulkes/libraryManagementSystem/master/wiki/images/importProject.png)
+
+## Step 3.
+Choose the project we checked out from GitHub (LibraryManagementSystem)
+![select root project](https://raw.githubusercontent.com/dfoulkes/libraryManagementSystem/master/wiki/images/selectProjectRoot.png)
+
+## Step 4.
+Click finish to complete the import
