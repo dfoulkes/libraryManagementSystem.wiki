@@ -30,3 +30,10 @@ Specification
 ## Useful Notes
 
 I have created a branch called dan in which I have implemented a solution to this problem, if you want to inspect this branch to see how I addressed the problem, although no cheating :) ideally only check the branch after finishing the exercise. 
+
+## Branching Strategy
+
+All your changes should be done on your own branch and not directly on master (default), for ease of identification please use your surname as the name of the branch.
+
+If you're new to git please see the cheat sheet on the further reading section.
+
