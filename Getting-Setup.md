@@ -32,4 +32,4 @@ Your now ready to start work.
 
 ## Step 2.
   choose Existing Project into Workspace
-  ![import to workspace image](libraryManagementSystem/wiki/images/importProject.png)
+  ![import to workspace image](https://raw.githubusercontent.com/dfoulkes/libraryManagementSystem/master/wiki/images/importProject.png)
