@@ -12,19 +12,19 @@ Specification
 
 ### Beginner
 
-**As** a user I should be able to checkout a book from a selection of books.
-**As** a user I should be able to return a book.
-**As** a admin I should be able to add new books to the library
+* **As** a user I should be able to checkout a book from a selection of books.
+* **As** a user I should be able to return a book.
+* **As** a admin I should be able to add new books to the library
 
-**When** a book is checked out it should not show in the list of available books.
-**When** a book is returned it should become available for other users.
+* **When** a book is checked out it should not show in the list of available books.
+* **When** a book is returned it should become available for other users.
 
 
 ### Intermediate
 
-**As** a admin I should be able to add new users who join the library.
-**As** a admin I expect to see a report showing the books overdue and  the users who have them.
-**When** a book is checked out it is expected to be returned within 3 days.
+* **As** a admin I should be able to add new users who join the library.
+* **As** a admin I expect to see a report showing the books overdue and  the users who have them.
+* **When** a book is checked out it is expected to be returned within 3 days.
 
 
 ## Useful Notes
