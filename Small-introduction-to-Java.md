@@ -1,3 +1,5 @@
+Note: for those who have never written java before please complete the exercise [Hello World](https://github.com/dfoulkes/libraryManagementSystem/wiki/Hello-World)
+
 okay, after reading the comments on Slack I'm getting the impression there's allot of even basic knowledge about Java.
 This blog is an attempt to address this problem.
 
