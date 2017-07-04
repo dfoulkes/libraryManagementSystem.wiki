@@ -1,3 +1,5 @@
+A simple hello world application to demonstrate how to make a small executable java application.
+
 ```java
 public class HelloWorld{
 
