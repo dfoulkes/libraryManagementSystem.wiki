@@ -3,6 +3,7 @@ This blog is an attempt to address this problem.
 
 Java is an object oriented language, which differs from languages like C although shares a familiar syntax. In OOP you need to structure you code more around objects then actions for example a simple pet object in java might look like:
 
+```java
 public class pet {
 
 public String type;
@@ -15,4 +16,4 @@ public(String type, String name, Integer age){
   this.type = type;
  }
 }
-
+java```
