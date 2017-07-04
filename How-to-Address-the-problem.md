@@ -17,3 +17,21 @@ public(String type, String name, Integer age){
  }
 }
 ```
+
+Okay now that we've define a pet lets imagine we want to keep many pets in a petstore.
+
+this might look like the following:
+
+```java
+public class petStore {
+   ArrayList<Pet> pets = new ArrayList<Pet>();
+   
+   public void addPet(Pet pet){
+     pets.add(pet);
+   }
+
+   public List<Pet> getPets(){
+     return pets;
+   }
+}
+```
