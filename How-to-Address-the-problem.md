@@ -35,3 +35,4 @@ public class petStore {
    }
 }
 ```
+What we have done here is [encapsulated](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)) pet(s) within the petstore thus the pet object can be reused for multiple pets.
